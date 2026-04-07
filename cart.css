@@ -1,0 +1,201 @@
+/* Styles for the cart page / cart panels */
+
+/* Generic container styles for both cart implementations */
+#cart-items, #cartItems {
+  max-width: 920px;
+  margin: 1.25rem auto;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+  color: #3b2b23;
+  font-family: inherit;
+}
+
+/* Version 1: list rendered as .cart-list > .cart-row */
+.cart-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.cart-row {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #fff, #fbf8f6);
+  border: 1px solid rgba(139,94,60,0.06);
+}
+.cart-img-section { text-align: center; }
+.cart-item-img { max-width: 100%; height: 120px; object-fit: cover; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.cart-no-img { width: 120px; height: 120px; background:#f0f0f0; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #999; font-size: 0.85rem; }
+.cart-info-section { display: flex; flex-direction: column; }
+.cart-details-section { display: flex; flex-direction: column; align-items: flex-end; min-width: 150px; }
+.cart-title { font-weight: 700; color: #6b3f24; font-size: 1rem; }
+.cart-desc { color: #6c5650; font-size: 0.9rem; margin-top: 0.25rem; }
+.cart-price, .cart-line { color: #8b5e3c; font-weight: 700; margin-top: 0.35rem; }
+.cart-qty { font-size: 0.95rem; color: #4b3a33; }
+.cart-actions { text-align: right; margin-top: 0.5rem; }
+.cart-actions .remove-item {
+  background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.cart-actions .remove-item:hover { background: linear-gradient(135deg, #ff5252, #dd4a42); box-shadow: 0 2px 6px rgba(255,107,107,0.3); }
+
+@media (max-width: 768px) {
+  .cart-row { grid-template-columns: 100px 1fr; }
+  .cart-item-img { height: 100px; }
+  .cart-no-img { width: 100px; height: 100px; }
+  .cart-details-section { align-items: flex-start; }
+  .cart-actions { text-align: left; }
+}
+
+.cart-total {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed rgba(139,94,60,0.08);
+  text-align: right;
+  font-size: 1.1rem;
+  color: #4b2f22;
+}
+
+#clear-cart {
+  display: block;
+  margin-top: 0.8rem;
+}
+#clear-cart button, #emptyCart, #clear-cart {
+  background: #fff;
+  border: 1px solid #e6bda3;
+  color: #8b5e3c;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Version 2: compact side-panel / list with .cart-item rows */
+.cart-item {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.cart-item img { width: 64px; height: 64px; object-fit: cover; border-radius: 6px; background:#f7f5f3 }
+.cart-item .meta { flex: 1; display:flex; flex-direction:column; gap:0.35rem; }
+.cart-item .name { font-weight:700; color:#5b3a2a; }
+.cart-item .controls { display:flex; gap:0.4rem; align-items:center; }
+.cart-item .controls button { background:#fff; border:1px solid #e6bda3; color:#8b5e3c; padding:4px 8px; border-radius:6px; cursor:pointer }
+.cart-item .controls .qty { min-width: 28px; text-align:center; display:inline-block }
+.cart-item .price { font-weight:700; color:#7a4f34; min-width:110px; text-align:right }
+
+/* small screens: stack cart-row columns */
+@media (max-width:640px) {
+  .cart-row { grid-template-columns: 1fr; text-align: left; }
+  .cart-actions { text-align: left; }
+  .cart-item img { width: 56px; height: 56px }
+  #cart-items, #cartItems { padding: 0.75rem; }
+}
+
+/* subtle utility */
+.muted { color: #8b7c75; font-size: 0.95rem }
+
+/* Accessibility: focus styles for keyboard users */
+.cart-actions .remove-item:focus, .cart-item .controls button:focus, #clear-cart button:focus { outline: 3px solid rgba(200,160,120,0.25); }
+
+/* 'Ver productos' button on cart page */
+.view-products-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(180deg,#caa680,#8b5e3c);
+  color: #fff;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(139,94,60,0.15);
+  text-decoration: none;
+  font-weight: 800;
+}
+.view-products-btn svg { width: 18px; height: 18px; flex: 0 0 18px; }
+.view-products-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(139,94,60,0.18); }
+.view-products-btn:active { transform: translateY(0); }
+.view-products-btn:focus { outline: 3px solid rgba(200,160,120,0.25); }
+
+/* Cart container (moved from inline styles in HTML) */
+#cart-items {
+  max-width: 900px;
+  margin: 1rem auto;
+  text-align: left;
+  padding: 1rem;
+}
+
+/* Action row under the cart */
+.cart-actions-row {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* Responsive: make the button full-width on small screens */
+@media (max-width: 520px) {
+  .view-products-btn {
+    display: inline-flex;
+    width: 100%;
+    justify-content: center;
+    padding: 12px 18px;
+    font-size: 1rem;
+  }
+}
+
+/* Empty cart message styling */
+.cart-empty {
+  text-align: center;
+  color: #7a6a64;
+  font-size: 1.05rem;
+  margin: 1.25rem 0;
+}
+
+
+
+
+/* Corrección: asegurar que los símbolos (+, −, 🗑) sean visibles y compatibles */
+.cart-item .controls button {
+  color: #3e2b19; /* contraste con fondo */
+  font-family: system-ui, -apple-system, "Segoe UI", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", "Arial", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1;
+  text-align: center;
+  background: #fff; /* asegurar contraste */
+  border: 1px solid #e6d6c8;
+  box-shadow: none;
+}
+
+/* tamaño y espaciado para los controles */
+.cart-item .controls .decrease,
+.cart-item .controls .increase {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}
+
+/* eliminar: opción 1 = usar emoji (con fallback a fuente de sistema) */
+.cart-item .controls .remove {
+  width: 40px;
+  height: 36px;
+  padding: 0;
+  color: #b93e2f;
+  background: #fff;
+}
+
+/* alternativa: usar un icono SVG inline vía background-image (si el emoji no se muestra) */
+/* Descomentar y usar si prefieres SVG en vez de emoji:
+.cart-item .controls .remove {
+  color: transparent;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b93e2f'><path d='M9 3v1H4v2h16V4h-5V3H9zm2 6v8h2V9h-2zm4 0v8h2V9h-2zM7 9v8h2V9H7z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+}
+*/

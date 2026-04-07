@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #F7F1EA; /* marrón muy claro */
+  color: #333;
+  line-height: 1.7;
+  padding-top: 64px; /* espacio para la barra de navegación fija */
+}
+
+header {
+  background: linear-gradient(135deg, #D2B48C, #E6D2B0); /* tonos marrón claro */
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #5A3B2A;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* section and section h2 moved to per-page CSS files */
+
+/* .imagenes, .valores moved to styles/pages/inicio.css */
+
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  background: #EDE0D0; /* marrón pálido */
+  color: #5A3B2A;
+  margin-top: 3rem;
+  font-weight: 500;
+}
+
+/* Estilos para la barra de navegación fija */
+#top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: #D2B48C; /* marrón claro */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+  gap: 16px;
+  z-index: 1000;
+}
+
+#top-nav .nav-left,
+#top-nav .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#site-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  border-radius: 50%; /* hace el logo circular/ovalado */
+  object-fit: cover;
+}
+
+.logo-link {
+  display: inline-block;
+  overflow: hidden; /* recorta el logo dentro del contenedor redondeado */
+  border-radius: 50%;
+}
+
+#top-nav a.nav-link {
+  text-decoration: none;
+  color: #fff;
+  background: rgba(90,59,42,0.9);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+#top-nav a.nav-link:hover {
+  background: rgba(90,59,42,1);
+}
+
+/* Carrito */
+#cart-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(90,59,42,0.9);
+  color: #fff;
+  text-decoration: none;
+}
+
+#cart-link svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.8;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ff6b6b;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* .btn-primary moved to styles/pages/contanto.css */
+
+/* Product-specific styles moved to styles/pages/producto.css */
+
+/* Bordes redondos globales */
+header,
+section,
+footer,
+.card,
+.btn-primary,
+#top-nav,
+.nav-link,
+#site-logo,
+#searchInput,
+.imagenes img {
+  border-radius: 12px;
+}
+
+/* Ajustes finos para elementos que requieren más o menos radio */
+#top-nav { border-radius: 0; } /* conservar barra recta en los extremos */
+.nav-link { border-radius: 18px; }
+#site-logo { border-radius: 8px; }
+.card { border-radius: 14px; }
+.btn-primary { border-radius: 14px; }
+
+/* Modal simple (popup) */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+.modal.open { display: flex; }
+.modal-overlay {
+  position: absolute; inset: 0; background: rgba(11,9,8,0.56);
+}
+.modal-dialog {
+  position: relative;
+  background: #fff;
+  width: 100%; max-width: 520px;
+  margin: 1rem;
+  border-radius: 12px;
+  padding: 1.25rem 1.25rem 1.5rem 1.25rem;
+  box-shadow: 0 20px 60px rgba(11,9,8,0.2);
+}
+.modal-dialog h2 { margin: 0 0 0.4rem 0; color: #6b3f24; }
+.modal-close {
+  position: absolute; top: 10px; right: 10px; background: transparent; border: none; font-size: 20px; cursor: pointer; color: #666;
+}
+.modal .field { margin: 0.6rem 0; }
+.modal .field label { display:block; margin-bottom:6px; color:#4b3a33; }
+.modal .field input { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6d7c0; }
+.modal .actions { display:flex; gap:8px; justify-content:flex-end; margin-top:10px; }
+.btn-secondary { background:#fff; border:1px solid #d6c3ad; padding:10px 12px; border-radius:10px; cursor:pointer; }
+.form-msg { margin-top:0.6rem; color:#b24; min-height:1.2rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .modal-dialog { transition: none; }
+}

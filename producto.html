@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos - Hair Boost</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="producto.css" />
+</head>
+<body>
+    
+  <nav id="top-nav">
+    <div class="nav-left">
+  <a href="Inicio.html" class="logo-link"><img id="site-logo" src="imagenes de inicio/logo -convertido-de-png.svg" alt="Hair Boost"></a>
+      <a class="nav-link" href="Inicio.html">Inicio</a>
+      <a class="nav-link" href="#">Productos</a>
+      <a class="nav-link" href="contanto.html">Contactos</a>
+    </div>
+    <div class="nav-right">
+      <a id="cart-link" href="cart.html" aria-label="Ver carrito">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 6h15l-1.5 9h-12z" stroke="#fff" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10" cy="19" r="1" fill="#fff"/>
+          <circle cx="18" cy="19" r="1" fill="#fff"/>
+        </svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <header class="header">
+    <h1 class="slide-hr"><font face="Garamond, 'Times New Roman', serif">Elige los productos que se adapten a tus necesidades!</font></h1>
+    <!-- Search is handled by js/buscador.js included at the end of the page -->
+
+  <main>
+    <section class="productos-list">
+      <center>
+        <h2>Productos🌿</h2>
+      </center>
+
+      <div class="search-container">
+        <input id="searchInput" type="search" placeholder="Busca un producto..." />
+      </div>
+
+    
+
+      <!-- Filtros por sección: muestran solo la categoría seleccionada en el grid -->
+      <div class="category-filters" role="tablist" aria-label="Filtrar por sección">
+        <button class="category-btn active" data-filter="all" aria-pressed="true">Todas</button>
+        <button class="category-btn" data-filter="hidratacion">Hidratación</button>
+        <button class="category-btn" data-filter="crecimiento">Crecimiento</button>
+        <button class="category-btn" data-filter="reparacion">Reparación</button>
+        <button class="category-btn" data-filter="rizos">Rizos</button>
+        <button class="category-btn" data-filter="control">Control</button>
+        <button class="category-btn" data-filter="premium">Premium</button>
+      </div>
+
+      <!-- Productos listados en grid para que el buscador los filtre de CONTROL -->
+      <div id="productsGrid" class="grid">
+
+
+        <div class="card" id="shampoo-brillo-extremo" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/shampoo.png" alt="Shampoo Brillo Extremo">
+          <div>
+            <h3>Shampoo Brillo Extremo</h3>
+            <p>Limpia suavemente y potencia el brillo.</p>
+          </div>
+          <div class="card-footer" >
+            <div class="left"><div class="price">RD$575</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+        
+        <!-- Productos de Crecimiento (añadidos por solicitud) -->
+        <div class="card" id="shampoo-growth-power-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Shampoo Growth Power">
+          <div>
+            <h3>Shampoo Growth Power</h3>
+            <p>Fórmula fortalecedora para estimular el crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$680</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="acondicionador-fortalecedor-romero-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Acondicionador Fortalecedor con Romero">
+          <div>
+            <h3>Acondicionador Fortalecedor con Romero</h3>
+            <p>Con extracto de romero para fortalecer la fibra capilar.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$590</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="tonico-capilar-bioboost-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Tónico Capilar Bioboost">
+          <div>
+            <h3>Tónico Capilar Bioboost</h3>
+            <p>Estimula la microcirculación y favorece el crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$760</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="aceite-ricino-romero-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Aceite de Ricino y Romero">
+          <div>
+            <h3>Aceite de Ricino y Romero</h3>
+            <p>Mezcla nutritiva para fortalecer y estimular la raíz.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$520</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="ampollas-crecemas-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Ampollas CreceMás">
+          <div>
+            <h3>Ampollas CreceMás</h3>
+            <p>Concentrado estimulante para ciclos de crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$440</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="tratamiento-7-dias-crece-rapido-main" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Tratamiento 7 Días Crece Rápido">
+          <div>
+            <h3>Tratamiento 7 Días Crece Rápido</h3>
+            <p>Ciclo intensivo de 7 días para activar el crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$980</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+        <div class="card" id="acondicionador-suavizante" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/acondicionador.png" alt="Acondicionador Suavizante">
+          <div>
+            <h3>Acondicionador Suavizante</h3>
+            <p>Desenreda y suaviza al instante.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$480</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="serum-anti-frizz"  data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/serum.png" alt="Sérum Anti-Frizz">
+          <div>
+            <h3>Sérum Anti-Frizz</h3>
+            <p>Controla el encrespamiento con acabado sedoso.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$640</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="spray-protector-solar-capilar" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/spray.jpg" alt="Spray Protector Solar Capilar">
+          <div>
+            <h3>Spray Protector Solar Capilar</h3>
+            <p>Protege el cabello de los daños del sol.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$450</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="mousse-brillo-natural" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/mousse.jpg" alt="Mousse Brillo Natural">
+          <div>
+            <h3>Mousse Brillo Natural</h3>
+            <p>Fija y aporta brillo sin apelmazar.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$500</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="aceite-ligero-de-bambu" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/aceite.jpg" alt="Aceite Ligero de Bambú">
+          <div>
+            <h3>Aceite Ligero de Bambú</h3>
+            <p>Nutriente ligero para un acabado satinado.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$700</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="spray-anti-humedad" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/spray.jpg" alt="Spray Anti-Humedad">
+          <div>
+            <h3>Spray Anti-Humedad</h3>
+            <p>Mantiene el peinado estable en ambientes húmedos.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$400</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="crema-alisadora-natural" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/crema.jpg" alt="Crema Alisadora Natural">
+          <div>
+            <h3>Crema Alisadora Natural</h3>
+            <p>Define y alisa con ingredientes naturales.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$750</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="gotas-de-seda-capilar" data-category="control">
+          <img class="card-img" loading="lazy" src="imagenes de control/gotas-de-seda.jpg" alt="Gotas de Seda Capilar">
+          <div>
+            <h3>Gotas de Seda Capilar</h3>
+            <p>Acabado sedoso y ligero.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$550</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+        
+          <!-- Productos de Hidratación (agregados para que el filtro los muestre en la página principal) -->
+          <div class="card" id="shampoo-hidra-boost-300ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Shampoo Hidra Boost 300ml">
+            <div>
+              <h3>Shampoo Hidra Boost 300ml</h3>
+              <p>Nutre intensamente y limpia sin resecar.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$950</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="acondicionador-nutri-repair-250ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Acondicionador Nutri-Repair 250ml">
+            <div>
+              <h3>Acondicionador Nutri-Repair 250ml</h3>
+              <p>Desenreda y aporta hidratación duradera.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$620</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="mascarilla-hidratante-250ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Mascarilla Hidratante 250ml">
+            <div>
+              <h3>Mascarilla Hidratante 250ml</h3>
+              <p>Tratamiento intensivo de hidratación y recuperación.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$780</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="serum-hidratante-30ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Sérum Hidratante 30ml">
+            <div>
+              <h3>Sérum Hidratante 30ml</h3>
+              <p>Acabado sedoso y protección contra el frizz.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$540</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+        
+          <div class="card" id="spray-humectante-150ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Spray Humectante 150ml">
+            <div>
+              <h3>Spray Humectante 150ml</h3>
+              <p>Refresca la hidratación entre lavados.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$460</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="acondicionador-nutritivo-200ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Acondicionador Nutritivo 200ml">
+            <div>
+              <h3>Leave-in 200ml</h3>
+              <p>Sedoso y desenredante.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$540</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="ampollas-hidratantes-10x2ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Ampollas Hidratantes 10x2ml">
+            <div>
+              <h3>Ampollas Hidratantes 10x2ml</h3>
+              <p>Concentrado intensivo para tratamiento semanal.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$420</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+
+          <div class="card" id="crema-de-peinar-hidratacion-200ml-main" data-category="hidratacion">
+            <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Crema de Peinar Hidratación 200ml">
+            <div>
+              <h3>Crema de Peinar Hidratación 200ml</h3>
+              <p>Control y definición con hidratación ligera sin apelmazar.</p>
+            </div>
+            <div class="card-footer">
+              <div class="left"><div class="price">RD$380</div></div>
+              <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+            </div>
+          </div>
+        </div>
+                  
+        <!-- Productos de crecimiento (agregados para que el filtro los muestre en la página principal) -->
+        <div class="card" id="shampoo-growth-power" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Shampoo Growth Power">
+          <div>
+            <h3>Shampoo Growth Power</h3>
+            <p>Fórmula fortalecedora para estimular el crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$680</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="acondicionador-fortalecedor-romero" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Acondicionador Fortalecedor con Romero">
+          <div>
+            <h3>Acondicionador Fortalecedor con Romero</h3>
+            <p>Con extracto de romero para fortalecer la fibra capilar.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$590</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="aceite-ricino-romero" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Aceite de Ricino y Romero">
+          <div>
+            <h3>Aceite de Ricino y Romero</h3>
+            <p>Mezcla nutritiva para fortalecer y estimular la raíz.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$520</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="ampollas-crecemas" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Ampollas CreceMás">
+          <div>
+            <h3>Ampollas CreceMás</h3>
+            <p>Concentrado estimulante para ciclos de crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$440</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+
+        <div class="card" id="tratamiento-7-dias-crece-rapido" data-category="crecimiento">
+          <img class="card-img" loading="lazy" src="imagenes de inicio/prudoctos.png" alt="Tratamiento 7 Días Crece Rápido">
+          <div>
+            <h3>Tratamiento 7 Días Crece Rápido</h3>
+            <p>Ciclo intensivo de 7 días para activar el crecimiento.</p>
+          </div>
+          <div class="card-footer">
+            <div class="left"><div class="price">RD$980</div></div>
+            <div class="right"><a class="btn-primary" href="#">Agregar</a></div>
+          </div>
+        </div>
+    
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Hair Boost — Hecho con amor por jóvenes emprendedoras.</p>
+  </footer>
+
+  <script src="cart-fixed.js"></script>
+  <script src="buscador.js"></script>
+  <script src="ratings.js"></script>
+  <script src="login.js"></script>
+
+</body>
+</html>

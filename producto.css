@@ -1,0 +1,217 @@
+/* Reglas específicas para producto.html */
+
+/* Section (local) */
+section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 1rem 2rem;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  color: #8B5E3C;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #D2B48C;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* Buscador */
+.search-container {
+  max-width: 900px;
+  margin: 1rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+#searchInput {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px 14px 10px 44px; /* espacio para la lupa */
+  border-radius: 12px;
+  border: 1px solid #d6c3ad;
+  font-size: 1rem;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0%200%2024%2024'><circle cx='11' cy='11' r='6' stroke='%238B5E3C' stroke-width='2' fill='none'/><line x1='20' y1='20' x2='15.5' y2='15.5' stroke='%238B5E3C' stroke-width='2' stroke-linecap='round'/></svg>");
+  background-repeat: no-repeat;
+  background-position: 12px center;
+  background-size: 18px;
+}
+
+/* Estilos para las líneas de producto (botones) */
+.product-lines {
+  max-width: 900px;
+  margin: 1rem auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 0 14px;
+}
+
+.line-btn {
+  background: linear-gradient(180deg, #C9A47A, #8B5E3C);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 6px 10px rgba(139,94,60,0.18);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+} 
+
+/* Filtros por categoría (chips) */
+.category-filters {
+  max-width: 900px;
+  margin: 0.75rem auto 1rem auto;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0 14px;
+}
+
+.category-btn {
+  background: #fff;
+  border: 1px solid #e6d7c0;
+  color: #6b3f24;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+}
+.category-btn.active,
+.category-btn:hover {
+  background: linear-gradient(180deg,#C9A47A,#8B5E3C);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(139,94,60,0.12);
+  transform: translateY(-3px);
+}
+
+/* Grid y tarjeta*/
+.grid {
+  display: grid;
+  /* columnas responsivas: mínimo 260px por tarjeta, crece hasta llenar el espacio */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  /* permitir más columnas en pantallas anchas */
+  max-width: 1200px;
+  margin: 1.25rem auto;
+  align-items: start;
+}
+
+/* Tarjeta de producto: diseño vertical, con imagen arriba y footer con acciones */
+.card {
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(11,9,8,0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.card:hover { transform: translateY(-6px); box-shadow: 0 20px 36px rgba(11,9,8,0.08); }
+
+/* Imagen dentro de la tarjeta: mantener proporción y mostrar completa */
+.card .card-img,
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  object-position: center center;
+  background: linear-gradient(180deg,#fbf9f7,#f7f5f3);
+  border-radius: 10px;
+  margin-bottom: 0.9rem;
+  display: block;
+  padding: 8px;
+}
+
+.card h3 { margin: 0 0 0.4rem 0; font-size: 1.05rem; color: #6b3f24; }
+.card p { margin: 0 0 0.7rem 0; color: #4b3a33; flex: 1 1 auto; }
+
+.card-footer { display: flex; gap: 0.6rem; align-items: center; justify-content: space-between; margin-top: 0.6rem; }
+.card-footer .left { display:flex; flex-direction: column; }
+.card-footer .price { font-weight: 900; color: #8B5E3C; }
+.card-footer .right .btn-primary { padding: 10px 14px; border-radius: 999px; }
+
+/* Botón 'Agregar' (btn-primary) - apariencia, hover, focus accesible */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(180deg,#C9A47A,#8B5E3C);
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 800;
+  box-shadow: 0 8px 18px rgba(139,94,60,0.12);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+  cursor: pointer;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(139,94,60,0.18); opacity: .98; }
+.btn-primary:active { transform: translateY(0); }
+.btn-primary:focus { outline: 3px solid rgba(201,164,122,0.25); outline-offset: 2px; }
+/* asegurar que los anchors se muestren como botones */
+a.btn-primary { display:inline-flex; }
+
+/* Rating stars */
+.rating { display:flex; gap:6px; align-items:center; margin-bottom:6px; }
+.rating .star {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  line-height: 1;
+  color: #cfcfcf;
+  padding: 4px;
+  cursor: pointer;
+  transition: transform 120ms ease, color 120ms ease, text-shadow 120ms ease;
+  border-radius: 6px;
+}
+.rating .star.hover,
+.rating .star:hover { color: #f5c542; transform: translateY(-2px); text-shadow: 0 2px 6px rgba(245,197,66,0.18); }
+.rating .star.selected { color: #f0b90b; text-shadow: 0 4px 14px rgba(240,185,11,0.18); }
+.rating .star:focus { outline: 3px solid rgba(240,185,11,0.18); outline-offset: 2px; }
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+}
+
+/* --- Título animado (H1) - mueve de izquierda a derecha --- */
+
+
+.slide-hr {
+  display: inline-block; /* permite transformar sin afectar el flujo */
+  /* Animación: entra desde la derecha y sale por la izquierda
+     - duración 10s (más lenta)
+     - linear para movimiento constante
+     - infinite: al terminar salta y vuelve a empezar */
+  animation: slideOutIn 10s linear infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes slideOutIn {
+  /* 0%: fuera a la derecha (invisible)
+     8%: ya visible entrando
+     85%: cruzando y visible
+     100%: fuera a la izquierda (invisible) */
+  0%   { transform: translateX(120%);  opacity: 0; }
+  8%   { transform: translateX(95%);   opacity: 1; }
+  85%  { transform: translateX(-95%);  opacity: 1; }
+  100% { transform: translateX(-120%); opacity: 0; }
+}
+
+/* Respeta la preferencia de reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+  .slide-hr { animation: none !important; }
+}

@@ -1,0 +1,82 @@
+/* Reglas específicas para inicio.html */
+
+/* Ajustes para las secciones principales */
+.historia, .mision, .vision, .valores {
+  margin-bottom: 1.5rem;
+}
+
+.imagenes img {
+  width: 42%;
+}
+
+/* Cambiar ligeramente el header en la página de inicio */
+header {
+  padding-bottom: 2.5rem;
+}
+
+/* Section and headings moved from global */
+section {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 1rem 2rem;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  color: #8B5E3C;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #D2B48C;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+.imagenes {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.imagenes img {
+  width: 45%;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.valores ul { list-style: none; padding-left: 1rem; }
+.valores li { margin-bottom: 0.7rem; }
+
+/* Ajustes para las imágenes de inicio */
+.inicio-image {
+  width: 140px; /* tamaño reducido */
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+@media (max-width: 520px) {
+  .inicio-image { width: 110px; }
+}
+
+/* Hero/banner ajustes */
+.hero { position: relative; text-align: center; overflow: hidden; border-radius: 14px; }
+.hero-bg { width: 100%; height: auto; display: block; opacity: 0.95; }
+.hero-content { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+.hero-content h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+.hero-content p { margin-bottom: 0.8rem; }
+
+/* Botón principal (mejora) */
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(180deg,#8B5E3C,#7a4f30);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 18px rgba(122,79,48,0.18);
+}
+.btn-primary:hover { transform: translateY(-3px); }
